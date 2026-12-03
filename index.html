@@ -465,8 +465,8 @@ const igloo = new THREE.Group(); scene.add(igloo);
 const GLOW = new THREE.Color(1.6, 0.68, 0.22), GLOW2 = new THREE.Color(0.55, 0.2, 0.06);
 const blockMat = new THREE.MeshStandardMaterial({ color: 0xdce6f0, roughness: 0.88, metalness: 0, map: snowTex, bumpMap: snowTex, bumpScale: 1.6,
   emissive: new THREE.Color(0x3a1806), emissiveIntensity: 0.05, envMapIntensity: 0.45 });
-pbrSet("snow_02", 0.55, () => [snowMat], 1.4);
-pbrSet("snow_01", 1, () => [blockMat, ...capMats], 1.6);
+pbrSet("clean_snow", 0.55, () => [snowMat], 1.4);
+pbrSet("clean_block", 1, () => [blockMat, ...capMats], 1.6);
 const blockList = [];
 const dummy = new THREE.Object3D();
 const jit = (a) => (Math.random() - 0.5) * a;
