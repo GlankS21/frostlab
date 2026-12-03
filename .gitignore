@@ -1,0 +1,5 @@
+.claude/
+.wrangler/
+dist/
+index-v*.html
+node_modules/
